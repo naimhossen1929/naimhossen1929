@@ -1,6 +1,6 @@
 <!-- Background Banner (upload your image to /assets/banner.png) -->
 <p align="center">
-  <img src="https://scontent.fdac24-2.fna.fbcdn.net/v/t39.30808-6/885670270_2247510099158459_5569401714253343355_n.jpg?stp=dst-jpg_tt6&cstp=mx2172x724&ctp=s2172x724&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=JdariMzPLQUQ7kNvwFAQIGS&_nc_oc=AdpNAxIsAAcJf0JQDK0EcCWz2_aCnKov4V20cnQzl0TeQ-NZ6SCSg6y5Q2OG_lU1TgU&_nc_zt=23&_nc_ht=scontent.fdac24-2.fna&_nc_gid=Vlh0Z_WBUOwyWhzzZbChcA&_nc_ss=7b2a8&oh=00_AQTJqpLQiE8cnEcd_RnBVxXlVYqciNYCamwtUzrKXsAGkg&oe=6B059D28" alt="Naim Hossen - Front-End Developer" width="100%" />
+  <img src="https://scontent.fdac24-2.fna.fbcdn.net/v/t39.30808-6/885670270_2247510099158459_5569401714253343355_n.jpg?stp=dst-jpg_tt6&cstp=mx2172x724&ctp=s2172x724&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeG-6zGhbedOG0uEd_QDcxvSLD7_b_S_F0ssPv9v9L8XSw-7qiYX7MeyWEIbpc9gOIpva4r0rv3maB1xRIwvC9A4&_nc_ohc=XhQGyxhJVPkQ7kNvwGSlF94&_nc_oc=AdrV6QJg4vFJj9QfQacQsu4OboDC072sDvE8jh4gHnrr0Uv52fJsyIDKiFYDO1PvSBQ&_nc_zt=23&_nc_ht=scontent.fdac24-2.fna&_nc_gid=Bt5WS0l8syXYx-2RSXt2BQ&_nc_ss=7b3a8&oh=00_AQX09MoaBp5KnycT4BTuQzKsE1DiqyKKQF0fI7dEJSkbkQ&oe=6B1455E8" alt="Naim Hossen - Front-End Developer" width="100%" />
 </p>
 
 <div align="center">
